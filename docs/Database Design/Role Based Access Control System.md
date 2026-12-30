@@ -2,7 +2,7 @@
 ---
 title: Role-Based Access-Control System
 config:
-  theme: neoneo
+  theme: neo
 ---
 erDiagram
 APP_USERS ||--|{ USER_ROLES : has
