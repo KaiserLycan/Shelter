@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/server/src/main/resources/db/migration/V1__create_users.sql" value="102cf52b-b9eb-41b9-97d8-479577bd58cb" />
+  </component>
+</project>
